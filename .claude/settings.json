@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "Bash(ls /c/Anshul/code/projects/refuge-chat-api-py/venv/Scripts/python*)"
+      "Bash(ls /c/Anshul/code/projects/refuge-chat-api-py/venv/Scripts/python*)",
+      "Bash(wsl -e bash -c \"cd /mnt/c/Anshul/code/projects/refuge-chat-api-py && venv/bin/python3.12 -m pip install langchain-chroma asyncpg 2>&1 | tail -5\")"
     ]
   }
 }

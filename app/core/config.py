@@ -14,15 +14,6 @@ class Settings(BaseSettings):
     ollama_model: str = "llama3.2"
     ollama_embedding_model: str = "nomic-embed-text"
 
-    # Vector store — "chroma" or "pgvector"
-    vector_store: str = "pgvector"
-
-    # ChromaDB
-    # chroma_url: str = "http://localhost:8000"
-    # WSL: use Windows host IP to reach Windows-side services
-    chroma_url: str = "http://10.255.255.254:8000"
-    chroma_collection: str = "pdf-documents"
-
     # pgvector / PostgreSQL
     # pgvector_host: str = "localhost"
     # WSL: use Windows host IP to reach Windows-side services
