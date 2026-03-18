@@ -8,13 +8,17 @@ async def get_pgvector_results(question: str) -> list[str]:
     embeddings = get_embeddings()
     query_vector = await embeddings.aembed_query(question)
 
-    conn = await asyncpg.connect(
-        host=settings.pgvector_host,
-        port=settings.pgvector_port,
-        database=settings.pgvector_db,
-        user=settings.pgvector_user,
-        password=settings.pgvector_password,
-    )
+    try:
+        conn = await asyncpg.connect(
+            host=settings.pgvector_host,
+            port=settings.pgvector_port,
+            database=settings.pgvector_db,
+            user=settings.pgvector_user,
+            password=settings.pgvector_password,
+            timeout=5,
+        )
+    except Exception as e:
+        raise RuntimeError(f"Could not connect to pgvector database: {e}")
 
     try:
         rows = await conn.fetch(
