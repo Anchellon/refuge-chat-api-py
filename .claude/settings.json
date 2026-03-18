@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /c/Anshul/code/projects/refuge-chat-api-py/venv/Scripts/python*)"
+    ]
+  }
+}

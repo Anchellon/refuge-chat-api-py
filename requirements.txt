@@ -1,0 +1,20 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# Config
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+
+# HTTP client (for health checks against Ollama)
+httpx==0.28.1
+
+# LangChain core + providers
+langchain-core==0.3.31
+langchain-ollama==0.2.3
+langchain-anthropic==0.3.7
+langchain-openai==0.3.3
+
+# Vector stores
+langchain-chroma==0.2.1
+asyncpg==0.30.0
